@@ -1,26 +1,66 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0d0a12;
+  --foreground: #f0eaf4;
+  --card: #1a1525;
+  --card-border: #2d2540;
+  --muted: #9b8ea8;
+  --accent: #d4879c;
+  --accent-glow: rgba(212, 135, 156, 0.35);
+  --rose: #e85d75;
+  --rose-glow: rgba(232, 93, 117, 0.3);
+  --lavender: #8b7cc8;
+  --lavender-glow: rgba(139, 124, 200, 0.3);
+  --peach: #d4a574;
+  --peach-glow: rgba(212, 165, 116, 0.3);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-border: var(--card-border);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-glow: var(--accent-glow);
+  --color-rose: var(--rose);
+  --color-rose-glow: var(--rose-glow);
+  --color-lavender: var(--lavender);
+  --color-lavender-glow: var(--lavender-glow);
+  --color-peach: var(--peach);
+  --color-peach-glow: var(--peach-glow);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2d2540 transparent;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans, system-ui, sans-serif);
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 3s ease infinite;
 }
