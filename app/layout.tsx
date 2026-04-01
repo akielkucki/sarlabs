@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | SarLabs",
   },
   description:
-    "Join SarLabs, the ultimate Minecraft server network featuring Lifesteal SMP, Generators, and high-stakes Hoplite Battle Royale. Play now at play.sarlabs.net",
+    "Join SarLabs, the ultimate Minecraft server network featuring Lifesteal SMP, Generators, and high-stakes Hoplite Battle Royale. Play now at sarlabs.minehut.com",
   keywords: [
     "Minecraft Lifesteal Server",
     "Best Minecraft Gens Server",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     "Minecraft survival PvP",
     "best Minecraft server 2025",
     "Minecraft ranked PvP",
-    "play.sarlabs.net",
+    "sarlabs.minehut.com",
   ],
   openGraph: {
     type: "website",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: "SarLabs",
     title: "SarLabs — Survive. Grind. Dominate.",
     description:
-      "The ultimate Minecraft network featuring Lifesteal, Gens, and high-stakes Battle Royale. Join 1,000+ players at play.sarlabs.net",
+      "The ultimate Minecraft network featuring Lifesteal, Gens, and high-stakes Battle Royale. Join 1,000+ players at sarlabs.minehut.com",
     images: [
       {
         url: "/og-image.png",
