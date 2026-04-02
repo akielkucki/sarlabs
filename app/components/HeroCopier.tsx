@@ -4,7 +4,7 @@ import { useState, useCallback } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Copy, Check } from "lucide-react";
 
-const SERVER_IP = "sarlabs.minehut.com";
+const SERVER_IP = "sarlabs.minehut.gg";
 
 export default function HeroCopier() {
   const [copied, setCopied] = useState(false);
